@@ -30,7 +30,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
       "properties":{
           "name": {
               "type" : "string",
-              "description" : "The firstName of the user", 
+              "description" : "The firstName of the user.", 
               "examples": [ "Bill"]
           },
           "usePart": {
@@ -50,7 +50,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
           },
           "usePercent": {
               "type": "object",
-              "description": "By including this property, the API shall also create userNames based on how much percent (approximately) of the Name you want to use",
+              "description": "By including this property, the API shall also create userNames based on how much percent (approximately) of the Name you want to use.",
               "properties": {
                   "percentageOfName": {
                       "type": "number",
@@ -63,7 +63,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
               }
           },
           "placement": {
-              "description": "Which part of the userName you want the Name combinations to be in (beggining, end)",
+              "description": "Which part of the userName you want the Name combinations to be in (beggining, end).",
               "type" : "string",
               "enum": [ "start", "end"]
           },
@@ -78,7 +78,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
 
 ```json
 "prefix": {
-    "description" : "A prefix that is placed in front of some userNames created",
+    "description" : "A prefix that is placed in front of some userNames created.",
     "type" : "string",
     "examples" : [ "sdi" ]
 }
@@ -86,7 +86,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
 - ***academicID***
 ```json
 "academicID": {
-    "description" : "Fill If the API is utilized in an academic context as it is originally intented, and whether you want the ID as part of some userNames suggested",
+    "description" : "Fill If the API is utilized in an academic context as it is originally intented, and whether you want the ID as part of some userNames suggested.",
     "type" : "string",
     "examples" : [ "23192040563" ]
 }
@@ -95,7 +95,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
 - ***separators***
 ```json
 "separators": {
-    "description" : "Separators/delimiters used by the userNames",
+    "description" : "Separators/delimiters used by the userNames.",
     "type" : "array",
     "items" : {
         "type" : "string"
@@ -107,7 +107,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
 - ***upperAmountOfNamesSuggested***
 ```json
 "upperAmountOfNamesSuggested": {
-    "description" : "An upper limit of the amount of userNames the API suggests.Depending on the call it might not be possible for it to be reached",
+    "description" : "An upper limit of the amount of userNames the API suggests.Depending on the call it might not be possible for it to be reached.",
     "type" : "integer",
     "examples" : [ 10 ]
 }
@@ -116,7 +116,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
 - ***characterLimits***
 ```json
 "characterLimits": {
-    "description" : "Confines how many characters long you want your suggested userNames to be",
+    "description" : "Confines how many characters long you want your suggested userNames to be.",
     "type" : "object",
     "properties" : {
         "lower" : {
@@ -130,3 +130,33 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
     }
 }
 ```
+- ***orderBy***
+```json
+"orderBy": {
+    "description" : "Based on which criteria your userNames are ordered.",
+    "type" : "string",
+    "enum" : [ "alphabetically" , "size" ]
+}
+```
+
+- ***order***
+```json
+"order": {
+    "description" : "Choose between ascending or descending.",
+    "type" : "string",
+    "enum" : [ "ascending" , "descending" ]
+}
+```
+
+- ***prioritizeBy***
+```json
+"prioritizeBy": {
+    "description" : "Prioritize the userNames suggested based on the techniques they were created by.",
+    "type" : "array",
+    "items" : {
+        "type" : "string"
+    },
+    "examples " : [ "prefixedIDs", "percentNames", "fullNames", "randomNames" ]
+}
+```
+
