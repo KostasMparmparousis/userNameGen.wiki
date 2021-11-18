@@ -17,7 +17,7 @@ The API follows a simple pricipal: While the only properties that are ***require
 to ***construct userNames*** based on a plethora of ***different techniques*** (i.e. prefixedIDs, fullNames, prefixedNames, partOfNames, etc.). Then you will be able to also define how the 
 names are ***ordered and prioritized***. 
 
-Now let's take a closer look to each ***property***.
+Now let's take a closer look to each ***property***. (Pay attention to each property's **description**).
 
 - ***firstName/lastName***
 
