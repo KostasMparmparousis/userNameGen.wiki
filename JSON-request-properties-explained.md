@@ -74,3 +74,59 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
       }
 }
 ```
+- ***prefix***
+
+```json
+"prefix": {
+    "description" : "A prefix that is placed in front of some userNames created",
+    "type" : "string",
+    "examples" : [ "sdi" ]
+}
+```
+- ***academicID***
+```json
+"academicID": {
+    "description" : "Fill If the API is utilized in an academic context as it is originally intented, and whether you want the ID as part of some userNames suggested",
+    "type" : "string",
+    "examples" : [ "23192040563" ]
+}
+```
+
+- ***separators***
+```json
+"separators": {
+    "description" : "Separators/delimiters used by the userNames",
+    "type" : "array",
+    "items" : {
+        "type" : "string"
+    },
+    "examples " : [ ".", "-" ]
+}
+```
+
+- ***upperAmountOfNamesSuggested***
+```json
+"upperAmountOfNamesSuggested": {
+    "description" : "An upper limit of the amount of userNames the API suggests.Depending on the call it might not be possible for it to be reached",
+    "type" : "integer",
+    "examples" : [ 10 ]
+}
+```
+
+- ***characterLimits***
+```json
+"characterLimits": {
+    "description" : "Confines how many characters long you want your suggested userNames to be",
+    "type" : "object",
+    "properties" : {
+        "lower" : {
+            "type" : "integer",
+            "examples" : [5]
+        },
+        "upper" : {
+            "type" : "integer",
+            "examples" : [12]
+         }
+    }
+}
+```
