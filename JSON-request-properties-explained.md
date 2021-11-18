@@ -151,7 +151,7 @@ Now let's take a closer look to each ***property***. (Pay attention to each prop
 - ***prioritizeBy***
 ```json
 "prioritizeBy": {
-    "description" : "Prioritize the userNames suggested based on the techniques they were created by.",
+    "description" : "Prioritize the userNames suggested based on the method they were created by.",
     "type" : "array",
     "items" : {
         "type" : "string"
