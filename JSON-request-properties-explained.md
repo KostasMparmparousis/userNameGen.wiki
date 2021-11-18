@@ -1,23 +1,4 @@
-Below we will dive into the semantics and the usage for every property defined in the [JSON request schema](https://github.com/KostasMparmparousis/userNameGen/wiki/JSON-request-schema-validator). But first let's examine the ***concept*** behind it's usage.
-
-```json
-{
-    "$schema": "http://json-schema.org/draft-07/schema",
-    "type": "object",
-    "minProperties": 2,
-    "maxProperties": 10,
-    "required": [
-        "firstName",
-        "lastName"
-    ]
-  }
-  ```
-  
-The API follows a simple pricipal: While the only properties that are ***required*** are a person's _firstName_ and _lastName_, ***by adding properties*** to the schema you will essentially enable it
-to ***construct userNames*** based on a plethora of ***different techniques*** (i.e. prefixedIDs, fullNames, prefixedNames, partOfNames, etc.). Then you will be able to also define how the 
-names are ***ordered and prioritized***. 
-
-Now let's take a closer look to each ***property***. (Pay attention to each property's **description**).
+Pay attention to each property's **description**.
 
 - ***firstName/lastName***
 
