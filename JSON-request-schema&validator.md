@@ -95,9 +95,6 @@ The following schema describes the request format the API is expecting to reciev
                   "placement": {
                       "type" : "string",
                       "enum": [ "start", "end"]
-                  },
-                  "caseSensitive": {
-                      "type": "boolean"
                   }
               }
         },
