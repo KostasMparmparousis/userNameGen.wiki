@@ -13,7 +13,7 @@ Pay attention to each property's **description**.
             "properties": {
                 "amountOfChars": {
                     "type": "integer",
-                    "description" : "Value between [0,sizeOf(Name) -1]. The size of the substring will be equal to 'amountOfChars'.",
+                    "description" : "Value between [ 0,sizeOf(Name)-1 ]. The size of the substring will be equal to 'amountOfChars'.",
                     "examples": [ 4 ]
                 },
                 "takeCharsFrom": {
