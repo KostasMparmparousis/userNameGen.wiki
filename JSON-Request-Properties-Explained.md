@@ -5,14 +5,15 @@ Pay attention to each property's **description**.
 ```json
 "Name": {
     "type": "object",
+    "description": "All the options for substring generating for either the firstName or the lastName",
     "properties":{
         "usePart": {
             "type": "object",
-            "description": "By including this property, the API will generate substrings of the Name to create possible suggestions.",
+            "description": "By including this property, the API will generate substrings of the Name to create possible suggestions based on the amount given.",
             "properties": {
                 "amountOfChars": {
                     "type": "integer",
-                    "description" : "The size of the substring will be equal to 'amountOfChars'.",
+                    "description" : "Value between [0,sizeOf(Name) -1]. The size of the substring will be equal to 'amountOfChars'.",
                     "examples": [ 4 ]
                 },
                 "takeCharsFrom": {
