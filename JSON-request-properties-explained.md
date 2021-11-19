@@ -1,45 +1,49 @@
 Pay attention to each property's **description**.
 
-- ***firstName/lastName***
+- ***Name*** (schema used by properties **firstName**/**lastName**)
 
 ```json
-"firstName": {
-      "type": "object",
-      "properties":{
-          "usePart": {
-              "type": "object",
-              "description": "By including this property, the API shall also create userNames that contain combinations with a specific amount of characters from the original name, that can also be taken from a specific position.",
-              "properties": {
-                  "amountOfChars": {
-                      "type": "integer",
-                      "examples": [ 4 ]
-                  },
-                  "takeCharsFrom": {
-                      "type": "string",
-                      "enum": [ "start", "end", "random" ]
-                  }
-              }
-          },
-          "usePercent": {
-              "type": "object",
-              "description": "By including this property, the API shall also create userNames based on how much percent (approximately) of the Name you want to use.",
-              "properties": {
-                  "percentageOfName": {
-                      "type": "number",
-                      "examples": [ 0.3 ]
-                  },
-                  "takeCharsFrom": {
-                      "type": "string",
-                      "enum": [ "start", "end", "random" ]
-                  }
-              }
-          },
-          "placement": {
-              "description": "Which part of the userName you want the Name combinations to be in (beginning, end).",
-              "type" : "string",
-              "enum": [ "start", "end"]
-          }
-      }
+"Name": {
+    "type": "object",
+    "properties":{
+        "usePart": {
+            "type": "object",
+            "description": "By including this property, the API will generate substrings of the Name to create possible suggestions.",
+            "properties": {
+                "amountOfChars": {
+                    "type": "integer",
+                    "description" : "The size of the substring will be equal to 'amountOfChars'.",
+                    "examples": [ 4 ]
+                },
+                "takeCharsFrom": {
+                    "type": "string",
+                    "description" : "Position from within the string you want the substring to be taken from.",
+                    "enum": [ "start", "end", "random" ]
+                }
+            }
+        },
+        "usePercent": {
+            "type": "object",
+            "description": "By including this property, the API will (approximately) create substrings for possible suggestions based on the percentage given.",
+            "properties": {
+                "percentageOfName": {
+                    "type": "number",
+                    "description" : " Value between (0.0,1.0). Size of the substring created:= sizeOf(Name)*percentageOfName.",
+                    "examples": [ 0.3 ]
+                },
+                "takeCharsFrom": {
+                    "type": "string",
+                    "description" : "Position from within the string you want the substring created to be taken from.",
+                    "enum": [ "start", "end", "random" ]
+                }
+            }
+        },
+        "placement": {
+            "description": "Which part of the suggestions you want the Name and its substrings to occupy (beginning, end).",
+            "type" : "string",
+            "enum": [ "start", "end"]
+        }
+    }
 }
 ```
 - ***prefix***
