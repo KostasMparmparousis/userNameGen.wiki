@@ -5,19 +5,10 @@ Pay attention to each property's **description**.
 ```json
 "firstName": {
       "type": "object",
-      "required" : [
-          "name"
-      ],
       "properties":{
-          "name": {
-              "type" : "string",
-              "description" : "The firstName of the user.", 
-              "examples": [ "Bill"]
-          },
           "usePart": {
               "type": "object",
-              "description": "By including this property, the API shall also create userNames that contain combinations with a specific amount of characters from the original name, that can also be taken from a specific position."
-              ,
+              "description": "By including this property, the API shall also create userNames that contain combinations with a specific amount of characters from the original name, that can also be taken from a specific position.",
               "properties": {
                   "amountOfChars": {
                       "type": "integer",
@@ -58,14 +49,6 @@ Pay attention to each property's **description**.
     "description" : "A prefix that is placed in front of some userNames created.",
     "type" : "string",
     "examples" : [ "sdi" ]
-}
-```
-- ***academicID***
-```json
-"academicID": {
-    "description" : "Fill If the API is utilized in an academic context as it is originally intended, and whether you want the ID as part of some userNames suggested.",
-    "type" : "string",
-    "examples" : [ "23192040563" ]
 }
 ```
 
