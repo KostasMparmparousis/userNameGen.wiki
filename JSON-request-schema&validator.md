@@ -6,106 +6,77 @@ The following schema describes the request format the API is expecting to reciev
     "$schema": "http://json-schema.org/draft-07/schema",
     "type": "object",
     "maxProperties": 9,
+
+    "$defs": {
+        "Name": {
+              "type": "object",
+              "properties":{
+                  "usePart": {
+                      "type": "object",
+                      "properties": {
+                          "amountOfChars": {
+                              "type": "integer",
+                              "examples": [ 4 ]
+                          },
+                          "takeCharsFrom": {
+                              "type": "string",
+                              "enum": [ "start", "end", "random" ]
+                          },
+                      }
+                  },
+                  "usePercent": {
+                      "type": "object",
+                      "properties": {
+                          "percentageOfName": {
+                              "type": "number",
+                              "examples": [ 0.3 ]
+                          },
+                          "takeCharsFrom": {
+                              "type": "string",
+                              "enum": [ "start", "end", "random" ]
+                          }
+                      }
+                  },
+                  "placement": {
+                      "type" : "string",
+                      "enum": [ "start", "end"]
+                  }
+              }
+        }
+    },
+
     "properties": {
+        "firstName": { "$ref": "#/$defs/Name" },
+        "lastName": { "$ref": "#/$defs/Name" },
 
-        "firstName": {
-              "type": "object",
-              "properties":{
-                  "usePart": {
-                      "type": "object",
-                      "properties": {
-                          "amountOfChars": {
-                              "type": "integer",
-                              "examples": [ 4 ]
-                          },
-                          "takeCharsFrom": {
-                              "type": "string",
-                              "enum": [ "start", "end", "random" ]
-                          },
-                      }
-                  },
-                  "usePercent": {
-                      "type": "object",
-                      "properties": {
-                          "percentageOfName": {
-                              "type": "number",
-                              "examples": [ 0.3 ]
-                          },
-                          "takeCharsFrom": {
-                              "type": "string",
-                              "enum": [ "start", "end", "random" ]
-                          }
-                      }
-                  },
-                  "placement": {
-                      "type" : "string",
-                      "enum": [ "start", "end"]
-                  }
-              }
-        },
-
-        "lastName": {
-              "type": "object",
-              "properties":{
-                  "usePart": {
-                      "type": "object",
-                      "properties": {
-                          "amountOfChars": {
-                              "type": "integer",
-                              "examples": [ 4 ]
-                          },
-                          "takeCharsFrom": {
-                              "type": "string",
-                              "enum": [ "start", "end", "random" ]
-                          },
-                      }
-                  },
-                  "usePercent": {
-                      "type": "object",
-                      "properties": {
-                          "percentageOfName": {
-                              "type": "number",
-                              "examples": [ 0.3 ]
-                          },
-                          "takeCharsFrom": {
-                              "type": "string",
-                              "enum": [ "start", "end", "random" ]
-                          }
-                      }
-                  },
-                  "placement": {
-                      "type" : "string",
-                      "enum": [ "start", "end"]
-                  }
-              }
-        },
-
-        "prefix": {
-            "type" : "string"
-        },
+        "prefix": { "type" : "string" },
+        
         "separators": {
             "type" : "array",
             "items" : {
                 "type" : "string"
             }
         },
-        "upperAmountOfNamesSuggested": {
-            "type" : "integer"
-        },
+        
+        "upperAmountOfNamesSuggested": { "type" : "integer" },
+        
         "orderBy": {
             "type" : "string",
             "enum" : [ "alphabetically" , "size" ]
         },
+        
         "order": {
             "type" : "string",
             "enum" : [ "ascending" , "descending" ]
         },
+        
         "prioritizeBy": {
             "type" : "array",
             "items" : {
                 "type" : "string"
             }
         },
+        
         "characterLimits": {
             "type" : "object",
             "properties" : {
