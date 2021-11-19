@@ -16,7 +16,7 @@ Pay attention to each property's **description**.
           },
           "usePart": {
               "type": "object",
-              "description": "By including this property, the API shall also create userNames that contain combinations with a specific amount of characters, that can also be taken from a specific position."
+              "description": "By including this property, the API shall also create userNames that contain combinations with a specific amount of characters from the original name, that can also be taken from a specific position."
               ,
               "properties": {
                   "amountOfChars": {
@@ -44,7 +44,7 @@ Pay attention to each property's **description**.
               }
           },
           "placement": {
-              "description": "Which part of the userName you want the Name combinations to be in (beggining, end).",
+              "description": "Which part of the userName you want the Name combinations to be in (beginning, end).",
               "type" : "string",
               "enum": [ "start", "end"]
           },
@@ -67,7 +67,7 @@ Pay attention to each property's **description**.
 - ***academicID***
 ```json
 "academicID": {
-    "description" : "Fill If the API is utilized in an academic context as it is originally intented, and whether you want the ID as part of some userNames suggested.",
+    "description" : "Fill If the API is utilized in an academic context as it is originally intended, and whether you want the ID as part of some userNames suggested.",
     "type" : "string",
     "examples" : [ "23192040563" ]
 }
@@ -88,7 +88,7 @@ Pay attention to each property's **description**.
 - ***upperAmountOfNamesSuggested***
 ```json
 "upperAmountOfNamesSuggested": {
-    "description" : "An upper limit of the amount of userNames the API suggests.Depending on the call it might not be possible for it to be reached.",
+    "description" : "An upper limit of the amount of userNames the API suggests. Depending on the call it might not be possible for it to be reached.",
     "type" : "integer",
     "examples" : [ 10 ]
 }
