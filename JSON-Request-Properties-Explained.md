@@ -5,7 +5,7 @@ Pay attention to each property's **description**.
 ```json
 "Name": {
     "type": "object",
-    "description": "All the options for substring generating for either the firstName or the lastName",
+    "description": "All the options for substring generating for either the firstName or the lastName.",
     "properties":{
         "usePart": {
             "type": "object",
@@ -51,7 +51,7 @@ Pay attention to each property's **description**.
 
 ```json
 "prefix": {
-    "description" : "A prefix that is placed in front of some userNames created.",
+    "description" : "Prefix to be used ahead of combinations.",
     "type" : "string",
     "examples" : [ "sdi" ]
 }
