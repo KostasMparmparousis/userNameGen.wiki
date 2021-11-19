@@ -5,23 +5,14 @@ The following schema describes the request format the API is expecting to reciev
 {
     "$schema": "http://json-schema.org/draft-07/schema",
     "type": "object",
-    "minProperties": 2,
-    "maxProperties": 10,
-    "required": [
-        "firstName",
-        "lastName"
-    ],
+    "maxProperties": 9,
     "properties": {
+
         "firstName": {
               "type": "object",
-              "required" : [
-                  "name"
-              ],
               "properties":{
-                  "name": {
-                      "type" : "string",
-                      "description" : " ", 
-                      "examples": [ "kostas"]
+                  "useFull": {
+                    "type": "boolean"
                   },
                   "usePart": {
                       "type": "object",
@@ -55,16 +46,12 @@ The following schema describes the request format the API is expecting to reciev
                   }
               }
         },
+
         "lastName": {
               "type": "object",
-              "required" : [
-                  "name"
-              ],
               "properties":{
-                  "name": {
-                      "type" : "string",
-                      "description" : " ", 
-                      "examples": [ "kostas"]
+                  "useFull": {
+                    "type": "boolean"
                   },
                   "usePart": {
                       "type": "object",
@@ -98,10 +85,8 @@ The following schema describes the request format the API is expecting to reciev
                   }
               }
         },
+
         "prefix": {
-            "type" : "string"
-        },
-        "academicID": {
             "type" : "string"
         },
         "separators": {
