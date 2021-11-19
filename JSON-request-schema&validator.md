@@ -11,9 +11,6 @@ The following schema describes the request format the API is expecting to reciev
         "firstName": {
               "type": "object",
               "properties":{
-                  "useFull": {
-                    "type": "boolean"
-                  },
                   "usePart": {
                       "type": "object",
                       "properties": {
@@ -50,9 +47,6 @@ The following schema describes the request format the API is expecting to reciev
         "lastName": {
               "type": "object",
               "properties":{
-                  "useFull": {
-                    "type": "boolean"
-                  },
                   "usePart": {
                       "type": "object",
                       "properties": {
