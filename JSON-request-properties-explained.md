@@ -47,10 +47,6 @@ Pay attention to each property's **description**.
               "description": "Which part of the userName you want the Name combinations to be in (beginning, end).",
               "type" : "string",
               "enum": [ "start", "end"]
-          },
-          "caseSensitive": {
-              "description": "Defines whether the algorithm will only suggest combinations of the Name with the same Capitalization as given or not.",
-              "type": "boolean"
           }
       }
 }
