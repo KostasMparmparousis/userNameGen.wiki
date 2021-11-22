@@ -64,12 +64,7 @@ The following schema describes the request format the API is expecting to reciev
             "type" : "string",
             "enum" : [ "alphabetically" , "size" ]
         },
-        
-        "order": {
-            "type" : "string",
-            "enum" : [ "ascending" , "descending" ]
-        },
-        
+       
         "prioritizeBy": {
             "type" : "array",
             "items" : {
