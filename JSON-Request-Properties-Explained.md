@@ -1,7 +1,6 @@
 Pay attention to each property's **description**.
 
 - ***Name*** (schema used by properties **firstName**/**lastName**)
-
 ```json
 "Name": {
     "type": "object",
@@ -47,8 +46,8 @@ Pay attention to each property's **description**.
     }
 }
 ```
-- ***prefix***
 
+- ***prefix***
 ```json
 "prefix": {
     "description" : "Prefix to be used ahead of combinations.",
@@ -95,21 +94,13 @@ Pay attention to each property's **description**.
     }
 }
 ```
+
 - ***orderBy***
 ```json
 "orderBy": {
     "description" : "Based on which criteria your userNames are ordered.",
     "type" : "string",
     "enum" : [ "alphabetically" , "size" ]
-}
-```
-
-- ***order***
-```json
-"order": {
-    "description" : "Choose between ascending or descending.",
-    "type" : "string",
-    "enum" : [ "ascending" , "descending" ]
 }
 ```
 
