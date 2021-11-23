@@ -1,4 +1,4 @@
-The following methods are the ones that can/will be included in your username generation process.
+The following methods are the ones that can/will be included in your username generation process. The ones you want to use can be explicitly specified when filling the `prioritizeBy` **property** in the **JSON request**.
 <br></br>
 ## prefixedID
 This application has been implemented to be fully utilized by Academic Institutions. With that in mind, a commonly found technique of Username generating 
@@ -66,3 +66,23 @@ every possible combination)
 <br></br>
 
 ## partOfNames
+The method will return combinations of substrings of your Firstname with your Lastname along with your chosen separators. This method is enabled if the `firstName.usePart` and/or the `lastName.usePart` objects are referenced in the **JSON Request**. For example:
+```
+{first:= ZZZXX, last:=YYYY, firstName.usePart.amountOfChars:=2, firstName.usePart.takeCharsFrom:="end", Separators:= [ "*" ]}
+```
+partOfNames will return:
+```
+XX*YYYY
+YYYY*XX
+```
+
+## percentOfNames
+The method will return (approximate) percent-based combinations of substrings of your Firstname with your Lastname along with your chosen separators. This method is enabled if the `firstName.usePercent` and/or the `lastName.usePercent` objects are referenced in the **JSON Request**. For example:
+```
+{first:= XXXXX, last:=YYZZZ, lastName.usePercent.percentageOfNames:=0.4, lastName.usePercent.takeCharsFrom:="start", Separators:= [ "*" ]}
+```
+percentOfNames will return:
+```
+XXXXX*YY
+YY*XXXXX
+```
