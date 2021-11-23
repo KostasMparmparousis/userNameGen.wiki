@@ -86,3 +86,6 @@ percentOfNames will return:
 XXXXX*YY
 YY*XXXXX
 ```
+
+## randomNames
+Method that is called **at the end** of execution. This will create userNames based on randomly picked substrings of the firstName and the lastName and all available Separators.  It will generate **5 random userNames** if the property `upperAmountOfNamesSuggested` is not defined, or else it will create `(upperAmountOfNamesSuggested-userNamesSoFar)` suggestions.
