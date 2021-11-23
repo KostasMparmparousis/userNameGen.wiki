@@ -1,4 +1,5 @@
-
+The following methods are the ones that can/will be included in your username generation process.
+<br></br>
 ## prefixedID
 This application has been implemented to be fully utilized by Academic Institutions. With that in mind, a commonly found technique of Username generating 
 in Greek Universities is by the concatenation of a distinct and unique prefix (allocated to each university) and a Person's Academic ID.
@@ -47,6 +48,7 @@ XXXX*YYYY
 YYYY*XXXX
 ```
 
+<br></br>
 Furthermore you can specifically state the **position** of the **first** and **last** in your proposed userNames, by assigning a value to the `firstName.placement` and `lastName.placement` properties inside the **JSON Request**. For example:
 ```
 {first:= XXXX, last:= YYYY, Separators= [ "*" ], firstName.placement:= "end", lastName.placement:= "start"  }
@@ -61,4 +63,6 @@ YYYY*XXX
 
 (Note: Semantically incorrect pairs such as `firstName.placement="start"` and `lastName.placement="start"` will be ignored and defaulted to returning 
 every possible combination)
+<br></br>
 
+## partOfNames
