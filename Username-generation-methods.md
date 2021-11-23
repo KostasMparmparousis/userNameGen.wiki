@@ -38,7 +38,7 @@ sdiYYYYXXXX
 The method will return combinations of your Firstname with your Lastname along with your chosen separators.
 
 ```
-{first:= XXXX, last:= YYYY, Separators= [ "-", "*" ]}
+{first:= XXXX, last:= YYYY, Separators:= [ "-", "*" ]}
 ```
 fullNames will return:
 ```
@@ -51,7 +51,7 @@ YYYY*XXXX
 <br></br>
 Furthermore you can specifically state the **position** of the **first** and **last** in your proposed userNames, by assigning a value to the `firstName.placement` and `lastName.placement` properties inside the **JSON Request**. For example:
 ```
-{first:= XXXX, last:= YYYY, Separators= [ "*" ], firstName.placement:= "end", lastName.placement:= "start"  }
+{first:= XXXX, last:= YYYY, Separators:= [ "*" ], firstName.placement:= "end", lastName.placement:= "start"  }
 ```
 fullNames will return:
 ```
