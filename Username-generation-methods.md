@@ -12,7 +12,7 @@ prefixedID:= sdiXXXX
 ```
 2. If the Academic ID contains the Person's inscription Year, then the prefix shall replace the substring until the first 2 digits of the inscriptionYear are found.
 ```
-{prefix:= sdi, InscriptionYear:= VVZZ, AcademicID:= YYYYZZZXXXX}
+{prefix:= sdi, InscriptionYear:= VVZZ, AcademicID:= YYYYVVZZXXXX}
 prefixedID:= sdiZZXXXX
 ```
 3. If neither of 1,2 are satisfied, the prefix will replace the first sizeOf(prefix) characters of the AcademicID.
